@@ -8,7 +8,11 @@ Reason for Use: API handler models ensure that your API remains flexible to chan
 Example: If your API expects or sends JSON payloads, the models used here should reflect the exact structure needed by clients interacting with the API, adhering to the OpenAPI specification.
 2. Domain Models
 Purpose: Domain models represent the core business logic and entities in your system. These are abstracted from how the data is sent or received by external clients. The domain models should focus on the problem you're solving (e.g., Orders, Products, Users) and remain independent of the external API structure.
+
+
 Reason for Use: Domain models give you flexibility and keep the business logic clean, allowing you to make changes to the API (e.g., renaming fields, adding fields, or changing formats) without needing to modify your internal logic. They are essential for implementing domain-driven design (DDD) principles and keeping the architecture robust and maintainable.
+
+
 Why Both?
 Separation of Concerns: By separating API models from domain models, you can change one without breaking the other. For example, you might decide to rename a field in the API for clarity, but your domain logic doesn't need to know or change based on that decision.
 Encapsulation of Logic: Domain models should focus on the core business rules, while API handler models should focus on input/output validation, formatting, and conversions.
